@@ -41,6 +41,12 @@ The project also applied Wilson confidence intervals, Chi-square tests, Pearson 
 The project includes seven visualizations covering sport-specific injury risk rates, correlation patterns, workload distributions, adjusted odds ratios, and external validation.
 
 <img width="2967" height="1752" alt="Figure1_DotPlot" src="https://github.com/user-attachments/assets/bb9a33b6-9fe4-474c-b24f-a004e52b42ae" />
+<img width="2114" height="1422" alt="Figure2_Boxplot" src="https://github.com/user-attachments/assets/64778d36-4b2f-4561-adf4-b55564e6c4bc" />
+<img width="2860" height="2372" alt="Figure3_Heatmap" src="https://github.com/user-attachments/assets/530feb34-d5a5-4db6-aead-e92e932b347d" />
+<img width="3576" height="2353" alt="Figure4_Forest_plot" src="https://github.com/user-attachments/assets/018a3ab3-f8cd-4308-9020-e6769b15b5ca" />
+<img width="1459" height="1152" alt="Figure5_dataset2_Scatter_plot" src="https://github.com/user-attachments/assets/f437ecfd-442b-4695-8bfd-fe5934f6dc07" />
+<img width="1759" height="1152" alt="Figure6_dataset2_Box_plot" src="https://github.com/user-attachments/assets/92d34396-867e-4e43-8a1f-7dc355f25c1c" />
+<img width="1457" height="702" alt="Figure7_dataset3_Forest_plot" src="https://github.com/user-attachments/assets/5d36afff-e1d2-4012-a22b-3fe00e47e6a6" />
 
 ### Findings
 
